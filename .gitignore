@@ -1,0 +1,22 @@
+# ===== 简历（Word 源文件，不上传 GitHub）=====
+*.docx
+
+# Word 临时锁定文件（~$xxx.docx）
+~$*.doc*
+
+# ===== 操作系统垃圾文件 =====
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# ===== 编辑器 / IDE =====
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===== 临时文件 =====
+*.tmp
+*.bak
+*.log
